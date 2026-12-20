@@ -1,0 +1,13 @@
+{
+  "channel_name": "Dinero Inteligente AI",
+  "topic": "Inteligencia artificial aplicada a negocios, productividad y automatización para autónomos y pequeñas empresas en España",
+  "audience": "personas de España y Latinoamérica que quieren aprender a usar herramientas de IA de forma práctica",
+  "language": "español de España",
+  "voice": "es-ES-AlvaroNeural",
+  "target_seconds": 55,
+  "video_width": 1080,
+  "video_height": 1920,
+  "gemini_model": "gemini-2.5-flash",
+  "videos_per_run": 2,
+  "max_images_per_video": 4
+}
